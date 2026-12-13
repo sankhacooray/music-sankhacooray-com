@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Music — Sankha Cooray · a music journey</title>
-<meta name="description" content="Keyboardist and arranger in a university orchestra — now exploring HCI research toward music. Performances, compositions, and computer-music experiments.">
+<title>Music - Sankha Cooray: keyboardist &amp; music experiments</title>
+<meta name="description" content="Keyboardist and arranger with the Sri Jayewardenepura faculty orchestra, Sisi Arundathee at the BMICH, a 2010 song, and eight browser music experiments.">
 <link rel="canonical" href="https://music.sankhacooray.com/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Music">
-<meta property="og:title" content="Music — Sankha Cooray · a music journey">
-<meta property="og:description" content="Keyboardist and arranger in a university faculty orchestra — now exploring HCI research toward music.">
+<meta property="og:title" content="Music - Sankha Cooray: keyboardist &amp; music experiments">
+<meta property="og:description" content="Orchestra keyboardist and arranger in Sri Lanka, 2013-2015, home-studio composition, and eight browser projects where music meets HCI.">
 <meta property="og:url" content="https://music.sankhacooray.com/">
 <meta property="og:image" content="https://music.sankhacooray.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -19,8 +19,8 @@
 <meta property="og:locale" content="en_US">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Music — Sankha Cooray · a music journey">
-<meta name="twitter:description" content="Keyboardist and arranger in a university faculty orchestra — now exploring HCI research toward music.">
+<meta name="twitter:title" content="Music - Sankha Cooray: keyboardist &amp; music experiments">
+<meta name="twitter:description" content="Orchestra keyboardist and arranger in Sri Lanka, 2013-2015, home-studio composition, and eight browser projects where music meets HCI.">
 <meta name="twitter:image" content="https://music.sankhacooray.com/og-image.png">
 <meta name="twitter:image:alt" content="Music — a music journey. Italic serif headline ‘People, instruments, chord and a little bit of code.’ on a dark warm background with stylised gold and cyan music notes.">
 
@@ -117,7 +117,11 @@ main{position:relative;z-index:1}
 .hero .eyebrow{grid-area:eb;margin-bottom:clamp(10px,2.4vh,22px)}
 .hero h1{grid-area:h1;font-family:var(--serif);font-weight:400;font-size:clamp(40px,min(7.2vw,11vh),96px);line-height:1.02;letter-spacing:-.02em;margin-bottom:clamp(14px,3vh,30px)}
 .hero h1 em{color:var(--gold)}
-.hero .lede{grid-area:lede;align-self:end;color:var(--dim);font-size:clamp(17px,2.7vh,21px);max-width:34ch}
+.hero .ledes{grid-area:lede;align-self:end;max-width:38ch;display:flex;flex-direction:column;gap:clamp(8px,1.5vh,14px)}
+.hero .lede{color:var(--dim);font-size:clamp(17px,2.7vh,21px);max-width:34ch}
+.hero .sub{color:var(--muted);font-size:clamp(13.5px,1.85vh,15px);line-height:1.55}
+.hero .sub a{color:var(--gold);text-decoration:underline;text-decoration-color:var(--gold-soft);text-underline-offset:2px}
+.hero .sub a:hover{text-decoration-color:var(--gold-dim)}
 .hero .chips{grid-area:chips;align-self:start;margin-top:clamp(14px,2.6vh,24px)}
 .hero-art{grid-area:art;align-self:center}
 .hero-art svg{display:block;width:100%;height:auto;max-height:min(46vh,400px)}
@@ -174,6 +178,8 @@ main{position:relative;z-index:1}
 .credits .cr{font-family:var(--mono);font-size:11px;letter-spacing:.03em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
 .credits .nm{font-size:15px;color:var(--text)}
 .credits .nm.me{color:var(--gold)}
+.panel .watch{font-weight:600;font-size:14px;color:var(--gold)}
+.panel .watch:hover{text-decoration:underline;text-underline-offset:3px}
 
 /* small concert cards under the stage feature */
 .minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(14px,2.6vh,24px)}
@@ -231,6 +237,9 @@ a.mini:hover{background:var(--card-hover)}
 
 .last{justify-content:flex-start}
 .last > .wrap:first-child{margin-top:auto}
+.apps-fallback{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.apps-fallback a{display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:999px;font-size:13.5px;color:var(--dim);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
+.apps-fallback a:hover{color:var(--text);background:var(--card-hover)}
 /* one full-width footer row: name | suite apps (cdn sankha-apps.js) centred | links.
    The end keeps >=32px clear on the right for the shared analytics badge. */
 .last{padding-bottom:0;row-gap:clamp(12px,2vh,20px)}
@@ -282,6 +291,179 @@ a.mini:hover{background:var(--card-hover)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
+
+<!-- Structured data: site, person, the two videos on the page, and the project index -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://music.sankhacooray.com/#website",
+  "name": "Music - Sankha Cooray",
+  "url": "https://music.sankhacooray.com/",
+  "inLanguage": "en",
+  "description": "Orchestra keyboardist and arranger in Sri Lanka, home-studio composition, and browser projects where music meets HCI.",
+  "publisher": {
+    "@id": "https://music.sankhacooray.com/#person"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://music.sankhacooray.com/#person",
+  "name": "Sankha Cooray",
+  "url": "https://sankhacooray.com",
+  "mainEntityOfPage": "https://music.sankhacooray.com/",
+  "jobTitle": [
+    "Keyboardist",
+    "Arranger"
+  ],
+  "description": "Keyboardist and arranger with the faculty orchestra of the University of Sri Jayewardenepura, 2013-2015, now building human-computer interaction projects for music.",
+  "knowsAbout": [
+    "Keyboard performance",
+    "Chord arrangement",
+    "Music production",
+    "MIDI",
+    "Human-computer interaction",
+    "Web Audio"
+  ],
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of Sri Jayewardenepura",
+    "url": "https://www.sjp.ac.lk/"
+  },
+  "sameAs": [
+    "https://github.com/sankhacooray",
+    "https://www.linkedin.com/in/sankhacooray/"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Band Introduction - Sisi Arundathee 2015",
+  "description": "The orchestra introduction from Sisi Arundathee 2015, the annual concert of the Faculty of Applied Sciences of the University of Sri Jayewardenepura, staged at the BMICH.",
+  "uploadDate": "2016-01-17",
+  "duration": "PT14M20S",
+  "thumbnailUrl": [
+    "https://i.ytimg.com/vi/xC8n4EGagz0/hqdefault.jpg"
+  ],
+  "embedUrl": "https://www.youtube.com/embed/xC8n4EGagz0",
+  "url": "https://music.sankhacooray.com/#stage"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Nil Ahasa Sara (2010)",
+  "description": "Nil Ahasa Sara, an original Sinhala song written for the Taxila Central College science day in 2010: sequenced, recorded and mixed at home, with a lip-sync video.",
+  "uploadDate": "2011-11-07",
+  "duration": "PT7M14S",
+  "thumbnailUrl": [
+    "https://i.ytimg.com/vi/imdawOKGn14/hqdefault.jpg"
+  ],
+  "embedUrl": "https://www.youtube.com/embed/imdawOKGn14",
+  "url": "https://music.sankhacooray.com/#compositions"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Music x HCI projects",
+  "itemListOrder": "https://schema.org/ItemListUnordered",
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "WebApplication",
+        "name": "Conduct",
+        "url": "https://conduct.sankhacooray.com/",
+        "applicationCategory": "MultimediaApplication",
+        "description": "A phone's movement becomes the instrument: Conductor, Theremin and Bow modes."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "WebApplication",
+        "name": "Soundbites",
+        "url": "https://augmented-human-lab.github.io/kiwrious/sound-bites/",
+        "applicationCategory": "MultimediaApplication",
+        "description": "A fork and spoon on a Kiwrious conductivity sensor: every bite sets the pitch of a live tone."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "WebApplication",
+        "name": "iTiles MIDI",
+        "url": "https://stakcos.com/itiles/midi/",
+        "applicationCategory": "MultimediaApplication",
+        "description": "A MIDI keyboard lights Bluetooth iTiles with every note."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "WebApplication",
+        "name": "Gamut",
+        "url": "https://gamut.sankhacooray.com/",
+        "applicationCategory": "MultimediaApplication",
+        "description": "The world's musical scales as shapes on one playable chromatic wheel."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "WebApplication",
+        "name": "Aruth",
+        "url": "https://aruth.sankhacooray.com/",
+        "applicationCategory": "ReferenceApplication",
+        "description": "Paste a Sinhala song and read its literary meaning in English."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "WebApplication",
+        "name": "Cadence",
+        "url": "https://cadence.sankhacooray.com/",
+        "applicationCategory": "MultimediaApplication",
+        "description": "Listens to a playlist for key, chord vocabulary and tempo, then groups songs that share a vibe."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "CreativeWork",
+        "name": "voxlab",
+        "description": "Hum melodies and beatbox grooves into the mic; it transcribes notes and drum hits and arranges the tracks. Not public yet."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "item": {
+        "@type": "CreativeWork",
+        "name": "voicelab",
+        "description": "Kiosk mics transcribe Sinhala speech, a hub gathers the live stream and a dashboard drives the labelling. Not public yet."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <canvas id="bg" aria-hidden="true"></canvas>
@@ -302,9 +484,12 @@ a.mini:hover{background:var(--card-hover)}
 
 <!-- ─── HERO ─── -->
 <section class="group" id="top" data-solo><div class="wrap hero">
-  <div class="eyebrow">A music journey · 2010 — present</div>
-  <h1>People, instruments, <em>chord</em><br>and a little bit of <em>code</em>.</h1>
-  <p class="lede">Keyboardist by hand, arranger by habit, co-lead of the faculty orchestra, once — now sneaking music into HCI research, one sensor at a time.</p>
+  <div class="eyebrow">Sankha Cooray · keyboardist, arranger, music experiments · 2010 — present</div>
+  <h1>People, instruments, <em>chord</em> - <br>and a little bit of <em>code</em>.</h1>
+  <div class="ledes">
+    <p class="lede">Keyboardist by hand, arranger by habit, co-lead of the faculty orchestra, once — now sneaking music into HCI research, one sensor at a time.</p>
+    <p class="sub">On this page: a <a href="#journey">timeline from 2010</a>, <a href="#stage">orchestra performances</a> including Sisi Arundathee at the BMICH, the 2010 Sinhala song <a href="#compositions">Nil Ahasa Sara</a> and how it was made at home, and <a href="#projects">eight browser experiments</a> where music meets human-computer interaction.</p>
+  </div>
   <div class="chips">
     <span class="chip">Colombo / Singapore</span>
     <span class="chip">part-time enthusiast</span>
@@ -470,6 +655,7 @@ a.mini:hover{background:var(--card-hover)}
         <li><span class="cr">Lyrics</span><span class="nm">Wasthsala Dayananda</span></li>
         <li><span class="cr">Vocals</span><span class="nm">Chathura Jayasankha &amp; Thrikala Dharani</span></li>
       </ul>
+      <a class="watch" href="https://www.youtube.com/watch?v=imdawOKGn14" target="_blank" rel="noopener">Watch Nil Ahasa Sara on YouTube</a>
     </div>
   </div>
   <div class="tools" id="studio" aria-label="In the studio">
@@ -545,7 +731,9 @@ a.mini:hover{background:var(--card-hover)}
   </div>
   <footer class="footer"><div class="fbar">
     <span class="fstart">Music · a music journey by Sankha Cooray</span>
-    <nav id="scn-apps" data-suite="music"></nav>
+    <!-- Static sibling links keep the suite bar crawlable and usable without JS;
+         sankha-apps.js replaces them with the full chip row once it loads. -->
+    <nav id="scn-apps" data-suite="music" aria-label="Sankha's music apps"><span class="apps-fallback"><a href="https://conduct.sankhacooray.com/" title="Your phone's movement becomes the instrument">Conduct</a><a href="https://gamut.sankhacooray.com/" title="The world's musical scales on one chromatic wheel">Gamut</a><a href="https://aruth.sankhacooray.com/" title="The literary meaning of Sinhala songs, in English">Aruth</a><a href="https://cadence.sankhacooray.com/" title="A playlist's keys, chords and tempo, grouped by vibe">Cadence</a></span></nav>
     <div class="fend">
     <a href="https://sankhacooray.com">sankhacooray.com</a>
     <a href="https://www.linkedin.com/in/sankhacooray/" target="_blank" rel="noopener">LinkedIn</a>
